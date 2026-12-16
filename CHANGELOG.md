@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Security
+
+- `react-router` 7.18.8 (GHSA-2rq8-3rm6-2w8f and GHSA-qhgm-jj2j-75wj, high, runtime).
+- Build tool `vite` raised to 8.4.4 (GHSA-p4f5-76q4-ffq7, critical: a network-exposed development server allowed
+  remote code execution; development server only).
+
 ## 0.1.3 - 2026-10-23
 
 ### Changed
